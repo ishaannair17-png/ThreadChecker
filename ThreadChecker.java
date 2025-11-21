@@ -14,6 +14,7 @@ public class ThreadChecker
 	            	for (int j = 1; j <= 1_000_000; j++)
 	            	{
 	                    total += j;
+	                    zdfzdsf
 	                }
 	            }
 	        });
